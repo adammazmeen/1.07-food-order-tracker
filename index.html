@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Food Order Tracker</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!--
+      Need a visual blank slate?
+      Remove all code in `styles.css`!
+    -->
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <h1>Food Order Tracker</h1>
+    <div>
+      <input type="text" id="food" placeholder="Enter food name">
+      <input type="number" id="quantity" placeholder="Quantity(1-10)">
+    </div>
+    <button id="order" onclick="addOrder()">Add Order</button>
+    <p id="message"></p>
+
+    <table id="foodOrders">
+      <thead>
+        <tr>
+          <th>Food Item</th>
+          <th>Quantity</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
